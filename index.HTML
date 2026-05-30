@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio Profesional | Dangelo Vera</title>
+
+    <!-- SEO BÁSICO -->
+    <meta name="description" content="Portafolio profesional de Dangelo Vera, estudiante de Ingeniería de Sistemas e Informática.">
+    <meta name="keywords" content="HTML5, CSS3, Java, Python, Portafolio Web, Ingeniería de Sistemas">
+    <meta name="author" content="Dangelo Alexander Vera Santisteban">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- FUENTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
+</head>
+    
+<body>
+
+    <div class="particulas"></div>
+
+    <!-- BANNER -->
+    <section id="banner" class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-contenido">
+
+            <img src="imagenes/sistemas.jpg" alt="Foto de perfil de Dangelo Vera" class="foto-principal">
+
+            <h1>Dangelo Alexander Vera Santisteban</h1>
+
+            <h2>Desarrollador Web | Programador | Estudiante de Ingeniería</h2>
+
+            <p>
+                Estudiante de Ingeniería de Sistemas especializado en desarrollo web,
+                programación orientada a objetos y soluciones tecnológicas innovadoras.
+            </p>
+
+            <div class="hero-botones">
+
+                <a href="#proyectos" class="btn">Ver proyectos</a>
+
+                <a href="#contacto" class="btn-secundario">Contacto</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENÚ -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+
+    <div class="container-fluid">
+
+        <a class="navbar-brand logo" href="#banner">
+            DV TECH
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse menu" id="menuPrincipal">
+
+            <div class="navbar-nav ms-auto align-items-lg-center gap-3">
+
+                <a class="nav-link" href="#inicio">Inicio</a>
+                <a class="nav-link" href="#habilidades">Habilidades</a>
+                <a class="nav-link" href="#timeline">Trayectoria</a>
+                <a class="nav-link" href="#proyectos">Proyectos</a>
+                <a class="nav-link" href="#certificados">Certificados</a>
+                <a class="nav-link" href="#video">Video</a>
+                <a class="nav-link" href="#contacto">Contacto</a>
+
+                <a href="DOCUMENTOS/CV_Dangelo_Profesional.pdf"
+                   target="_blank"
+                   class="btn-cv">
+
+                    <i class="fa-solid fa-eye"></i>
+                    Ver CV
+
+                </a>
+
+                <a href="DOCUMENTOS/CV_Dangelo_Profesional.pdf"
+                   download="CV_Dangelo_Vera_Santisteban.pdf"
+                   class="btn-cv">
+
+                    <i class="fa-solid fa-download"></i>
+                    Descargar CV
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+    <main>
+
+        <!-- SOBRE MÍ -->
+        <section id="inicio" class="tarjeta animacion">
+
+            <h2>Sobre mí</h2>
+
+            <div class="sobre-mi">
+
+                <img src="imagenes/FOTO PERSONAL.jpeg" alt="Foto personal de Dangelo Vera">
+
+                <div>
+
+                    <p>
+                        Soy estudiante universitario apasionado por la tecnología,
+                        el diseño web moderno y el desarrollo de software.
+                    </p>
+
+                    <p>
+                        Me especializo en crear interfaces visuales profesionales
+                        utilizando HTML5, CSS3 y Java.
+                    </p>
+
+                    <p>
+                        Mi objetivo es convertirme en desarrollador full stack
+                        y crear soluciones digitales innovadoras.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- OBJETIVO PROFESIONAL -->
+        <section class="tarjeta animacion">
+
+            <h2>Objetivo Profesional</h2>
+
+            <p>
+                Mi objetivo es desarrollar soluciones tecnológicas innovadoras,
+                especializarme en desarrollo Full Stack y contribuir al crecimiento
+                digital de las organizaciones.
+            </p>
+
+        </section>
+
+        <!-- FORMACIÓN ACADÉMICA -->
+        <section class="tarjeta animacion">
+
+            <h2>Formación Académica</h2>
+
+            <div class="formacion">
+
+                <div class="formacion-item">
+
+                    <h3>Ingeniería de Sistemas e Informática</h3>
+
+                    <p>Universidad Señor de Sipán</p>
+
+                    <p>2022 - Actualidad</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="tarjeta animacion">
+
+            <h2>Habilidades Profesionales</h2>
+
+            <div class="contenedor-habilidades">
+
+                <div class="skill">
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <p>Desarrollo estructurado de páginas web modernas.</p>
+                </div>
+
+                <div class="skill">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <p>Diseño responsive con animaciones y efectos.</p>
+                </div>
+
+                <div class="skill">
+                    <i class="fa-brands fa-java"></i>
+                    <h3>Java</h3>
+                    <p>Desarrollo de aplicaciones orientadas a objetos.</p>
+                </div>
+
+                <div class="skill">
+                    <i class="fa-brands fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Automatización y programación moderna.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NIVEL DE HABILIDADES -->
+        <section class="tarjeta animacion">
+
+            <h2>Nivel de habilidades</h2>
+
+            <div class="skill-bar">
+                <p>HTML5 - 95%</p>
+                <div class="barra">
+                    <div class="progreso html"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <p>CSS3 - 90%</p>
+                <div class="barra">
+                    <div class="progreso css"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <p>Java - 85%</p>
+                <div class="barra">
+                    <div class="progreso java"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <p>Python - 75%</p>
+                <div class="barra">
+                    <div class="progreso python"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- TECNOLOGÍAS -->
+        <section class="tarjeta animacion">
+
+            <h2>Tecnologías</h2>
+
+            <div class="slider">
+
+                <div class="slide-track">
+
+                    <img src="TECNOLOGIAS/html.jpg" alt="HTML5">
+                    <img src="TECNOLOGIAS/css.jpg" alt="CSS3">
+                    <img src="TECNOLOGIAS/java.jpg" alt="Java">
+                    <img src="TECNOLOGIAS/python.jpg" alt="Python">
+                    <img src="TECNOLOGIAS/github.png" alt="GitHub">
+                    <img src="TECNOLOGIAS/vscode.png" alt="Visual Studio Code">
+
+                    <img src="TECNOLOGIAS/html.jpg" alt="HTML5">
+                    <img src="TECNOLOGIAS/css.jpg" alt="CSS3">
+                    <img src="TECNOLOGIAS/java.jpg" alt="Java">
+                    <img src="TECNOLOGIAS/python.jpg" alt="Python">
+                    <img src="TECNOLOGIAS/github.png" alt="GitHub">
+                    <img src="TECNOLOGIAS/vscode.png" alt="Visual Studio Code">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TRAYECTORIA -->
+        <section id="timeline" class="tarjeta animacion">
+
+            <h2>Mi trayectoria</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h3>2022</h3>
+                    <p>Inicio de Ingeniería de Sistemas.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2023</h3>
+                    <p>Aprendizaje de HTML5 y CSS3.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2024</h3>
+                    <p>Desarrollo de proyectos Java.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2025</h3>
+                    <p>Creación de portafolios modernos y diseño web profesional.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="tarjeta animacion">
+
+            <h2>Mis proyectos</h2>
+
+            <div class="grid-proyectos">
+
+                <div class="proyecto">
+
+                    <img src="imagenes/clinica.png" alt="Sistema Clínica Veterinaria">
+
+                    <div class="contenido-proyecto">
+
+                        <h3>Sistema Clínica Veterinaria</h3>
+
+                        <p>
+                            Sistema desarrollado para gestión de mascotas
+                            y atención veterinaria.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="proyecto">
+
+                    <img src="imagenes/matricula.jpg" alt="Sistema de Matrícula">
+
+                    <div class="contenido-proyecto">
+
+                        <h3>Sistema de Matrícula</h3>
+
+                        <p>
+                            Aplicación desarrollada en Java utilizando
+                            programación orientada a objetos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="proyecto">
+
+                    <img src="imagenes/web diseño.png" alt="Portafolio Tecnológico">
+
+                    <div class="contenido-proyecto">
+
+                        <h3>Portafolio Tecnológico</h3>
+
+                        <p>
+                            Diseño web moderno con estilo tecnológico,
+                            limpio y profesional.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ESTADÍSTICAS -->
+        <section class="tarjeta animacion">
+
+            <h2>Estadísticas</h2>
+
+            <div class="estadisticas">
+
+                <div class="numero">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>10+</h3>
+                    <p>Proyectos realizados</p>
+                </div>
+
+                <div class="numero">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h3>4</h3>
+                    <p>Tecnologías dominadas</p>
+                </div>
+
+                <div class="numero">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>3</h3>
+                    <p>Años aprendiendo</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CERTIFICADOS -->
+        <section id="certificados" class="tarjeta animacion">
+
+            <h2>Certificados</h2>
+
+            <div class="grid-proyectos">
+
+                <div class="proyecto">
+                    <img src="CERTIFICADOS/certificado html.png" alt="Certificado HTML5" class="certificado-img">
+                    <h3>HTML5 Profesional</h3>
+                </div>
+
+                <div class="proyecto">
+                    <img src="CERTIFICADOS/certificado python.png" alt="Certificado Python" class="certificado-img">
+                    <h3>Python</h3>
+                </div>
+
+                <div class="proyecto">
+                    <img src="CERTIFICADOS/certificado java.png" alt="Certificado Java" class="certificado-img">
+                    <h3>Java</h3>
+                </div>
+
+                <div class="proyecto">
+                    <img src="CERTIFICADOS/certificado vscode.png" alt="Certificado Visual Studio Code" class="certificado-img">
+                    <h3>Visual Studio Code</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- VIDEO -->
+        <section id="video" class="tarjeta animacion tarjeta-video">
+
+            <h2>Video Académico</h2>
+
+            <video controls>
+                <source src="multimedia/video academico.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+
+        </section>
+
+        <!-- AUDIO -->
+        <section class="tarjeta animacion">
+
+            <h2>Audio de Bienvenida</h2>
+
+            <div class="contenedor-audio">
+
+                <audio controls>
+                    <source src="multimedia/bienvenida.mp3" type="audio/mp3">
+                    Tu navegador no soporta audio HTML5.
+                </audio>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+        <section id="contacto" class="tarjeta animacion">
+
+            <h2>Formulario de Contacto</h2>
+
+            <form id="formulario-contacto">
+
+                <input type="text" id="nombre" placeholder="Ingrese su nombre" required>
+
+                <input type="email" id="correo" placeholder="Ingrese su correo" required>
+
+                <input type="tel" id="telefono" placeholder="Ingrese su teléfono" required>
+
+                <select id="servicio" required>
+
+                    <option value="">Seleccione una opción</option>
+                    <option>Diseño Web</option>
+                    <option>Programación</option>
+                    <option>Base de Datos</option>
+
+                </select>
+
+                <textarea id="mensaje" placeholder="Escriba su mensaje" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+                <p id="mensaje-formulario"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Dangelo Alexander Vera Santisteban</h3>
+
+        <p>Portafolio Profesional Universitario</p>
+
+        <div class="redes">
+
+            <a href="https://www.instagram.com/dalexx_31/" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://github.com/Alexxito-exe" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/dangelo-alex-undefined-b9093a412/" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- MODAL CERTIFICADOS -->
+    <div id="modal-certificado" class="modal">
+
+        <span class="cerrar-modal">&times;</span>
+
+        <img class="modal-contenido" id="imagen-modal" alt="Certificado ampliado">
+
+    </div>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <a href="#banner" class="btn-top">↑</a>
+
+</body>
+
+</html>
